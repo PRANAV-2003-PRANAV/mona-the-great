@@ -1,5 +1,5 @@
 #include<stdio.h>
 int main() {
-    printf("Hello mokanasri");
+    printf("Hello sottathalai pranav");
     return 0;
 }
